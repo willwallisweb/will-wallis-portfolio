@@ -2,6 +2,7 @@ import NavBar from '@/components/NavBar';
 import ScrollProgressBar from '@/components/ScrollProgressBar';
 import CaseStudyLayout from '@/components/CaseStudyLayout';
 import Footer from '@/components/Footer';
+import BackToTopButton from '@/components/BackToTopButton';
 
 export const metadata = {
   title: 'Silencio1 Case Study — Will Wallis',
@@ -174,6 +175,7 @@ export default function Silencio1Case() {
       </CaseStudyLayout>
 
       <Footer />
+      <BackToTopButton />
     </main>
   );
 }

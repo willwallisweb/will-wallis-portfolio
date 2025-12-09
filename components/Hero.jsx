@@ -25,6 +25,7 @@ export default function Hero() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button
+                type="button"
                 onClick={() => scrollToSection('projects')}
                 className="btn-primary"
               >

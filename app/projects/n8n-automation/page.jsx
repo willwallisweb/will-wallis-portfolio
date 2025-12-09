@@ -2,6 +2,7 @@ import NavBar from '@/components/NavBar';
 import ScrollProgressBar from '@/components/ScrollProgressBar';
 import CaseStudyLayout from '@/components/CaseStudyLayout';
 import Footer from '@/components/Footer';
+import BackToTopButton from '@/components/BackToTopButton';
 
 export const metadata = {
   title: 'n8n Automation Case Study — Will Wallis',
@@ -187,6 +188,7 @@ export default function N8NAutomationCase() {
       </CaseStudyLayout>
 
       <Footer />
+      <BackToTopButton />
     </main>
   );
 }

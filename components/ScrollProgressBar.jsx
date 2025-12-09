@@ -24,6 +24,8 @@ export default function ScrollProgressBar() {
       role="progressbar"
       aria-label="Page scroll progress"
       aria-valuenow={Math.round(scrollProgress)}
+      aria-valuemin={0}
+      aria-valuemax={100}
     />
   );
 }

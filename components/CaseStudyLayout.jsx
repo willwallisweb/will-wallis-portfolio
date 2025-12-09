@@ -59,29 +59,13 @@ export default function CaseStudyLayout({
         </article>
 
         {/* Back Link */}
-        <div className="mt-20 pt-12 flex flex-col gap-6 border-t border-neutral-200 dark:border-neutral-800 md:flex-row md:items-center md:justify-between">
-          <div>
-            <p className="text-sm uppercase tracking-[0.3em] text-neutral-500">
-              Navigate
-            </p>
-            <p className="text-lg text-neutral-800 dark:text-neutral-200">
-              Explore more of my work or return home.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-4">
-            <a
-              href="/#projects"
-              className="btn-secondary"
-            >
-              View more projects
-            </a>
-            <a
-              href="/"
-              className="btn-primary"
-            >
-              Back to home
-            </a>
-          </div>
+        <div className="mt-20 pt-12 flex flex-col gap-4 border-t border-neutral-200 dark:border-neutral-800 md:flex-row md:items-center md:justify-between">
+          <a
+            href="/#projects"
+            className="btn-secondary"
+          >
+            View more projects
+          </a>
         </div>
       </div>
     </div>

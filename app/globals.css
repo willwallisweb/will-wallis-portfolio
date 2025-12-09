@@ -22,6 +22,26 @@
     background-attachment: fixed;
   }
 
+  .skip-link {
+    position: absolute;
+    top: 1rem;
+    left: 50%;
+    transform: translate(-50%, -200%);
+    z-index: 100;
+    background: #0f172a;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    opacity: 0;
+  }
+
+  .skip-link:focus-visible {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
@@ -54,15 +74,15 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center gap-2 rounded-full bg-ink-500 px-6 py-3 font-medium text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent;
+    @apply inline-flex items-center gap-2 rounded-full bg-ink-500 px-6 py-3 font-semibold text-white shadow-card ring-1 ring-black/10 transition-all duration-200 hover:-translate-y-0.5 hover:bg-ink-700 focus-visible:ring-2 focus-visible:ring-accent/70 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent dark:bg-indigo-400 dark:text-ink-700 dark:ring-white/20 dark:hover:bg-indigo-300 dark:focus-visible:ring-white/70;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center gap-2 rounded-full border border-neutral-200 px-6 py-3 font-medium text-ink-500 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-900 dark:border-neutral-700 dark:text-neutral-50 dark:hover:bg-neutral-800;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/60 bg-white/80 px-6 py-3 font-medium text-ink-500 shadow-soft backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-white/80 hover:shadow-card focus-visible:ring-2 focus-visible:ring-accent/70 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent dark:border-white/15 dark:bg-white/10 dark:text-white dark:hover:bg-white/15 dark:focus-visible:ring-white/70;
   }
 
   .card-project {
-    @apply overflow-hidden rounded-3xl bg-gradient-to-br from-white via-white to-neutral-50 p-6 shadow-soft ring-1 ring-black/5 transition-all duration-300 backdrop-blur-xl hover:-translate-y-1 hover:shadow-card border border-white/70 dark:border-white/10 dark:from-white/10 dark:via-white/5 dark:to-transparent dark:ring-white/10;
+    @apply overflow-hidden rounded-3xl bg-gradient-to-br from-white via-white to-neutral-50 p-6 shadow-soft ring-1 ring-black/5 transition-all duration-300 backdrop-blur-xl hover:-translate-y-1 hover:scale-[1.01] hover:shadow-card hover:ring-black/10 border border-white/70 dark:border-white/10 dark:from-white/10 dark:via-white/5 dark:to-transparent dark:ring-white/10 dark:hover:ring-white/20;
   }
 
   .section-heading {
@@ -137,4 +157,5 @@
     @apply absolute left-0 top-1/2 h-3 w-3 rounded-full border-2 border-white bg-accent shadow-soft dark:border-neutral-900;
     transform: translateY(-50%);
   }
+
 }
