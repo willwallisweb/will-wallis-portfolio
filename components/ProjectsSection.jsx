@@ -18,7 +18,7 @@ export default function ProjectsSection() {
   {
     tag: 'UX Research / Design',
     title: 'Silencio1 – Speculative AI wearable for private voice interaction',
-    image: '/ai-placeholder-image.webp',
+    image: '/silencio-logo.png',
     description:
       'Research-led final year thesis exploring how people might interact with AI in public without sacrificing privacy or increasing screen time. I combined surveys, interviews, and forum analysis to understand attitudes towards voice assistants, privacy, and digital wellbeing.',
     bullets: [
@@ -31,7 +31,7 @@ export default function ProjectsSection() {
   {
     tag: 'Automation / Systems Thinking',
     title: 'Automating client booking workflows with n8n',
-    image: '/ai-placeholder-image.webp',
+    image: '/n8n-logo.png',
     description:
       'Designed an automation concept that connects form submissions (Google Forms / Typeform) directly to calendar events (Google Calendar). The workflow structures form data, creates events with rich descriptions, and sends confirmation emails—removing manual data entry and reducing context loss.',
     bullets: [
