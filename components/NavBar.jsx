@@ -9,6 +9,7 @@ export default function NavBar() {
     { label: 'Home', href: '/' },
     { label: 'About', href: '/#about' },
     { label: 'Projects', href: '/#projects' },
+    { label: 'Media', href: '/media' },
     { label: 'Skills', href: '/#skills' },
     { label: 'Contact', href: '/#contact' },
   ];

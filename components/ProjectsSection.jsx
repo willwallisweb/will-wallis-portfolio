@@ -7,7 +7,7 @@ export default function ProjectsSection() {
     title: 'Evaluating AI systems for clarity, trust & usefulness',
     image: '/ai-placeholder-image.webp',
     description:
-      'Freelance AI Evaluation & Quality Contributor assessing model outputs at scale. I reviewed responses for accuracy, clarity, compliance, reasoning quality, and alignment with real user intent—then used those insights to improve prompts, guidelines, and system behaviour.',
+      'Freelance AI Evaluation & Quality Contributor assessing model outputs at scale. I reviewed responses for accuracy, clarity, compliance, reasoning quality, and alignment with real user intent, then used those insights to improve prompts, guidelines, and system behaviour.',
     bullets: [
       'Interpreting ambiguous instructions and user context',
       'Distinguishing between superficially good and genuinely robust reasoning',
@@ -33,7 +33,7 @@ export default function ProjectsSection() {
     title: 'Automating client booking workflows with n8n',
     image: '/n8n-logo.png',
     description:
-      'Designed an automation concept that connects form submissions (Google Forms / Typeform) directly to calendar events (Google Calendar). The workflow structures form data, creates events with rich descriptions, and sends confirmation emails—removing manual data entry and reducing context loss.',
+      'Designed an automation concept that connects form submissions (Google Forms / Typeform) directly to calendar events (Google Calendar). The workflow structures form data, creates events with rich descriptions, and sends confirmation emails, removing manual data entry and reducing context loss.',
     bullets: [
       'Mapping manual processes into reliable automated workflows',
       'Defining triggers, actions, and data transformation logic',

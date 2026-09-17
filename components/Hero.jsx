@@ -15,13 +15,13 @@ export default function Hero() {
           {/* Text Content */}
           <div>
             <div className="text-sm font-semibold text-accent mb-4 uppercase tracking-wide">
-              AI, UX & Emerging Tech
+              UX, AI & Emerging Tech
             </div>
             <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
-              Designing at the intersection of people and technology.
+              Designing at the intersection of people, technology, and what's next.
             </h1>
             <p className="text-lg text-neutral-600 dark:text-neutral-400 mb-8 max-w-lg">
-              I'm a Digital Media Design graduate based in London exploring how we design technology in ways that respect people. I work across user research, AI evaluation, and product thinking.
+              I'm a working professional based in London with a background in Digital Media Design, focused on UX, AI evaluation, and product and operations thinking, with a continued interest in emerging technology. Alongside that, I create video and graphic content, from music visuals to branded promo work.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button

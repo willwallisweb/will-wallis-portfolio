@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Will Wallis — UX Designer & AI Evaluator',
-  description: 'Portfolio of Will Wallis, a Digital Media Design graduate exploring AI UX, user research, and product thinking from London.',
+  title: 'Will Wallis, UX Designer & AI Evaluator',
+  description: 'Portfolio of Will Wallis, working across AI UX, product thinking, and media creation from London.',
 };
 
 export default function RootLayout({ children }) {

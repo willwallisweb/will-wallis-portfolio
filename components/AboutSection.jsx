@@ -5,8 +5,9 @@ export default function AboutSection() {
     'AI, UX, and Human–AI Interaction',
     'User Research and Synthesis',
     'Product Discovery and Strategy',
-    'Automation and System Design',
+    'Operations and Automation',
     'Privacy, Trust, and Emerging Tech',
+    'Video and Graphic Media Creation',
   ];
 
   return (
@@ -17,7 +18,7 @@ export default function AboutSection() {
         <div>
           <div className="max-w-3xl space-y-6 mb-12 text-justify leading-relaxed">
             <p>
-              <strong>I’m a Digital Media Design graduate with a strong focus on Human–Computer Interaction and user-centred design. </strong>
+              <strong>I have a background in Digital Media Design with a strong focus on Human–Computer Interaction and user-centred design. </strong>
               My background trained me to think critically about how people actually use technology;
               what they expect, where they get stuck, and how systems can earn (or lose) their trust.
               Whether I’m designing interfaces, evaluating AI behaviour, or improving workflows,
@@ -31,21 +32,29 @@ export default function AboutSection() {
               safety, and alignment with real user intent. I’ve designed edge-case prompts to expose model
               weaknesses, compared system behaviours, and built a strong instinct for what makes AI interactions
               feel reliable, helpful, and human-centred.
-              It’s part research, part critical thinking, and part product sense — all skills I love using.
+              It’s part research, part critical thinking, and part product sense, all skills I love using.
             </p>
 
             <p className="mt-6">
               My final-year thesis explored <strong>trust and privacy in AI-enabled mobile devices</strong>,
-              leading to a speculative concept called <strong>Silencio1</strong> — a wearable that enables
+              leading to a speculative concept called <strong>Silencio1</strong>, a wearable that enables
               private AI interaction in public spaces. This project involved surveys, interviews,
               and deep qualitative research. It taught me not just how to gather insights,
               but how to interpret them and turn them into meaningful design decisions.
             </p>
 
             <p className="mt-6">
-              Across everything I do, I’m drawn to roles where <strong>people, product thinking, and AI meet</strong> —
-              whether that’s in UX, AI evaluation, or emerging tech. I’m motivated by understanding how users think
-              and building systems that work <em>with</em> them, not against them.
+              Across everything I do, I’m drawn to roles where <strong>people, product thinking, and AI meet</strong>,
+              whether that’s in UX, AI evaluation, product, operations, or emerging tech more broadly. I’m motivated by
+              understanding how users think and building systems that work <em>with</em> them, not against them. I'm
+              currently working professionally while continuing to build in this space, with the aim of moving further
+              into it over time.
+            </p>
+
+            <p className="mt-6">
+              Alongside that, I also create <strong>video and graphic content</strong>, from music visuals and
+              visualisers to branded promo and event work. You can see examples of that on my{' '}
+              <a href="/media" className="text-accent font-medium hover:underline">Media page</a>.
             </p>
           </div>
 
